@@ -1,3 +1,16 @@
+# Time Capture Settings (Zeiterfassungs-Einstellungen)
+Im DocType **Time Capture Settings** sind mehrere Einstellungen zu treffen.
+
+# Urlaube
+Für die Urlaubskonfiguration müssen folgende DocTypes konfiguriert werden:
+
+- **Leave Type**
+- **Leave Policy**
+- **Leave Period** (am besten für mehrere Jahre im Voraus -> Beispiel: Je Jahr eine Leave Period)
+- **Holiday List** (am besten für mehrere Jahre im Voraus -> Beispiel: Eine **Holiday List** mit einer mehrjährigen Laufzeit)
+
+# Feiertagslisten und Erwartete Arbeitsstunden
+
 Dieser Artikel beantwortet folgende Frage:
 **Wie erfasse ich Teilzeitkräfte (bspw. Werkstudenten)?**
 
