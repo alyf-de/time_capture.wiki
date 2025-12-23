@@ -1,5 +1,3 @@
-# Urlaube
-
 ## Mitarbeiter-Hooks und Validierungen
 
 ### Automatische Urlaubsrichtlinien-Zuweisung
