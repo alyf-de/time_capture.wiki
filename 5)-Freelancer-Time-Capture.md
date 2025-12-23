@@ -1,5 +1,3 @@
-# Freelancer Zeiterfassung
-
 ## Erstellung und Konfiguration von Freelancern
 
 ### Freelancer erstellen
