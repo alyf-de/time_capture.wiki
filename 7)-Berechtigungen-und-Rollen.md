@@ -1,5 +1,3 @@
-# Berechtigungen und Rollen
-
 ## System Manager / Accountant Ausnahmen
 
 Benutzer mit den Rollen **System Manager** oder **Accountant** haben erweiterte Rechte:
