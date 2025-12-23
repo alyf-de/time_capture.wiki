@@ -103,3 +103,9 @@ Unter *Mindestalter für Entwürfe (Tage)* können Sie festlegen, dass nur Entw�
 ### E-Mail-Inhalt
 
 Die E-Mail enthält eine Liste aller ungebuchten **Zeiterfassung**-Dokumente des Mitarbeiters mit Datum und Status.
+
+## Weitere DocTypes
+Aus der gebuchten **Zeiterfassung** werden folgende DocTypes erzeugt:
+
+- Ein oder mehrere **Stundenzettel**
+- Eine **Anwesenheit**
