@@ -18,10 +18,6 @@ Lösung in ERPNext:
 - Die erwartete tägliche Arbeitszeit beträgt 8h
 <img width="1042" height="387" alt="image" src="https://github.com/user-attachments/assets/c58d7fc4-b918-4555-9409-b2743fcd3c64" />
 
-
-<img width="1060" height="411" alt="Bildschirmfoto 2025-10-28 um 10 29 54" src="https://github.com/user-attachments/assets/ec8350a1-59fb-482a-b997-5bd59c2d75fd" />
-
-
 ## 2) Flexible Aufteilung
 Beispiel:
 - Torsten ist Werkstudent, der von Montag bis Freitag 20h Wochenstunden erbringen soll. 
