@@ -1,2 +1,3 @@
-Für weitere Fragen kontaktieren Sie uns gerne:
+Für weitere Fragen:
+Kontaktieren Sie uns gerne:
 hallo@alyf.de
