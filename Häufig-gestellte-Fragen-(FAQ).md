@@ -4,7 +4,8 @@ Diese Frage lässt sich am besten mit zwei Beispielen beantworten.
 
 ## 1) Vertraglich festgelegte Tage
 Beispiel: 
-Tanja arbeitet von Montag bis Donnerstag je 8h. Sie hat (vertraglich festgelegt!) jeden Freitag, Samstag und Sonntag frei.
+- Tanja arbeitet von Montag bis Donnerstag je 8h.
+- Sie hat (vertraglich festgelegt!) jeden Freitag, Samstag und Sonntag frei.
 
 Gewünschte Auswirkung auf ERPNext:
 Freitags (zzgl. zu Sa + So) soll die **Zeiterfassung** nicht automatisch erstellt werden.
@@ -18,7 +19,8 @@ Lösung in ERPNext:
 
 ## 2) Flexible Aufteilung
 Beispiel:
-Torsten ist Werkstudent, der von Montag bis Freitag 20h Wochenstunden erbringen soll. Wie er die Wochenstunden auf die Tage verteilt, ist nicht vertraglich geregelt.
+- Torsten ist Werkstudent, der von Montag bis Freitag 20h Wochenstunden erbringen soll. 
+- Wie er die Wochenstunden auf die Tage verteilt, ist nicht vertraglich geregelt.
 
 Gewünschte Auswirkung auf ERPNext: 
 Grundsätzlich wird an jedem Tag (außer an Feiertagen, Samstagen und Sonntagen) eine Arbeitszeit von 4h (20h / 5 Arbeitstage pro Woche) vom System erwartet.
