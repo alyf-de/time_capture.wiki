@@ -5,6 +5,7 @@
 ### Freelancer erstellen
 
 Um einen neuen Freelancer im System anzulegen, verwenden Sie den DocType **Freelancer erstellen**. Dieser erstellt automatisch:
+<img width="1291" height="496" alt="image" src="https://github.com/user-attachments/assets/dbc7bcd0-1ca0-479a-9864-4825fe315f95" />
 
 - Ein neues Benutzerkonto mit der "Freelancer"-Rolle
 - Eine Sperrung aller Module außer **Zeiterfassung** für diesen Benutzer
@@ -14,6 +15,7 @@ Um einen neuen Freelancer im System anzulegen, verwenden Sie den DocType **Freel
 **Hinweis**: Nach der Erstellung können Sie den Benutzer in der Benutzerliste überprüfen.
 
 ## Freelancer Zeiterfassung
+<img width="1291" height="407" alt="image" src="https://github.com/user-attachments/assets/98fccbd4-5bb5-4f21-ad23-dcc6dafdaa03" />
 
 ### Unterschiede zu Mitarbeiter-Zeiterfassung
 
