@@ -1,3 +1,6 @@
+Nachfolgende Beschreibung gibt eine Übersicht zur App.
+Die Beschreibungen sind teilweise sehr technisch. Die Detailseiten orientieren sich stärker an die Endnutzer.
+
 ## Zweck und Hauptfunktionen
 
 Die **Time Capture** App ist eine Erweiterung für ERPNext/Frappe HRMS zur präzisen Erfassung von Arbeitszeiten auf Projektebene und Aufgabenbasis. Die App ermöglicht es Unternehmen, Arbeitszeiten systematisch zu erfassen, zu validieren und mit anderen ERPNext-Modulen zu verknüpfen.
