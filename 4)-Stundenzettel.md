@@ -1,5 +1,3 @@
-# Stundenzettel
-
 ## Stundenzettel-Erstellung
 
 ### Automatische Erstellung bei Submission
