@@ -26,5 +26,27 @@ Dies bedeutet, dass Sie bei Bedarf manuell neue **Urlaubszuweisungen** erstellen
 
 **Hinweis**: Eine Funktion zur automatischen Erstellung von **Urlaubszuweisungen** für neue Perioden ist geplant, aber noch nicht implementiert.
 
-## **Absence Plan** (**Abwesenheitsplan**)
-...
+## Absence Plan (Abwesenheitsplan)
+
+**Wofür wird der Abwesenheitsplan genutzt?**
+
+Der Abwesenheitsplan ergänzt den **Urlaubsantrag (Leave Application)**. Er dient für **geplante Abwesenheiten**, die **nicht** als Urlaub verbucht werden sollen und für die trotzdem **keine Zeiterfassung** erforderlich ist – z. B. Fortbildung, Home Office ohne Zeiterfassung oder externe Termine. Für diese Tage muss der Mitarbeiter keine Arbeitszeiten erfassen; das System behandelt sie nach Freigabe wie freie Tage in der **Zeiterfassung** und in den Auswertungen.
+
+**Ablauf in Kürze**
+
+1. **Anlegen:** Mitarbeiter oder HR legt einen Abwesenheitsplan an (Mitarbeiter, Urlaubstyp, Leave Approver).
+2. **Termine:** Einzelne Daten eintragen oder über **Bulk Insert** einen Zeitraum (optional mit Wochentagsfilter) einfügen. Vergangene und heutige Daten werden automatisch entfernt.
+3. **Freigabe:** Der Leave Approver wird per E-Mail informiert, prüft den Plan und setzt den Status auf **Genehmigt** oder **Abgelehnt**.
+4. **Submit:** Nur mit Status „Genehmigt“ oder „Abgelehnt“ kann der Plan abgeschlossen werden. Der Mitarbeiter erhält eine E-Mail über das Ergebnis.
+
+**Auswirkung in Zeiterfassung / Anwesenheit**
+
+- Für Tage eines **genehmigten** Abwesenheitsplans muss **keine Zeiterfassung** erfasst werden.
+- Das System erstellt für diese Tage automatisch einen **Anwesenheit**-Eintrag und verknüpft ihn mit dem Abwesenheitsplan.
+- Diese Tage fließen in die Auswertungen (z. B. Anwesenheit, Metriken) ein; der hinterlegte Urlaubstyp wird berücksichtigt (z. B. bei Krankheitstagen).
+
+**Wichtige Hinweise**
+
+- **Kein Urlaubskonto:** Der Abwesenheitsplan erzeugt **keine Leave-Ledger-Einträge** und reduziert den Urlaubsbestand nicht.
+- **Stornierung:** Ein abgeschlossener Plan kann nur storniert werden, wenn der **erste Tag** des Plans noch in der **Zukunft** liegt. Liegen (auch nur einige) Tage in der Vergangenheit, muss stattdessen der Button **„Delete Future Dates“** genutzt werden, um zukünftige Termine aus dem Plan zu entfernen.
+- **Keine Dopplungen:** Dieselben Daten dürfen für einen Mitarbeiter nicht in mehreren Abwesenheitsplänen vorkommen.
