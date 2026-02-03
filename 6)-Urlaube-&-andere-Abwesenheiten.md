@@ -32,6 +32,12 @@ Dies bedeutet, dass Sie bei Bedarf manuell neue **Urlaubszuweisungen** erstellen
 
 Der Abwesenheitsplan ergänzt den **Urlaubsantrag (Leave Application)**. Er dient für **geplante Abwesenheiten**, die **nicht** als Urlaub verbucht werden sollen und für die trotzdem **keine Zeiterfassung** erforderlich ist – z. B. Berufsschule oder inoffizieller wöchentlich freier Tag. Für diese Tage muss der Mitarbeiter keine Arbeitszeiten erfassen; das System behandelt sie nach Freigabe wie freie Tage in der **Zeiterfassung** und in den Auswertungen.
 
+Formularansicht:
+<img width="1277" height="698" alt="image" src="https://github.com/user-attachments/assets/5554278f-eb31-4b75-9cea-6a4a810e758e" />
+
+"Massen-Einfügen"-Dialog:
+<img width="1281" height="924" alt="image" src="https://github.com/user-attachments/assets/724eb49a-3d06-4794-8108-9b146389d71a" />
+
 **Ablauf in Kürze**
 
 1. Anlegen: Mitarbeiter oder HR legt einen **Abwesenheitsplan** an (Mitarbeiter, Urlaubstyp, Leave Approver).
@@ -50,3 +56,8 @@ Der Abwesenheitsplan ergänzt den **Urlaubsantrag (Leave Application)**. Er dien
 - Kein Urlaubskonto: Der **Abwesenheitsplan** erzeugt keine **Leave-Ledger-Einträge**. Das heißt: Das Abwesenheitskontingent wird nicht angepasst! Daher sollte kein Erholungsurlaub o.ä. verwendet werden. Der **Abwesenheitsplan** richtet sich eher an Duale Studenten oder Auszubildende.
 - Stornierung: Ein gebuchter Plan kann nur storniert werden, wenn der erste Tag des Plans noch in der Zukunft liegt. Liegen (auch nur einige) Tage in der Vergangenheit, muss stattdessen der "Delete Future Dates"-Knopf genutzt werden, um zukünftige Termine aus dem Plan zu entfernen.
 - Keine Dopplungen: Dieselben Daten dürfen für einen Mitarbeiter nicht in mehreren Abwesenheitsplänen vorkommen. Ansonsten wäre unterschiedliche Urlaubstypen für ein spezifisches Datum möglich.
+
+**Unterschiede zum Urlaubsantrag**
+- **Anwesenheit**-Eintrag wird nicht im Voraus erstellt, sondern erst an den jeweiligen Abwesenheitstagen.
+- Vereinfachte Eingabe für mehrere Tage.
+- Ein **Urlaubsantrag** überschreibt Einträge im DocType **Anwesenheit**. Dadurch kann bspw. bei **Abwesenheitsplan** mit wöchentlich frei = Freitag trotzdem ein **Urlaubsantrag** für eine Woche gestellt werden, der dann 5 Urlaubstage abzieht.
