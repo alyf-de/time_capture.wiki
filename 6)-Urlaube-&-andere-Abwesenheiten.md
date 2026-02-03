@@ -26,3 +26,5 @@ Dies bedeutet, dass Sie bei Bedarf manuell neue **Urlaubszuweisungen** erstellen
 
 **Hinweis**: Eine Funktion zur automatischen Erstellung von **Urlaubszuweisungen** für neue Perioden ist geplant, aber noch nicht implementiert.
 
+## **Absence Plan** (**Abwesenheitsplan**)
+...
