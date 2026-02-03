@@ -33,10 +33,10 @@ Dies bedeutet, dass Sie bei Bedarf manuell neue **Urlaubszuweisungen** erstellen
 Der Abwesenheitsplan ergänzt den **Urlaubsantrag (Leave Application)**. Er dient für **geplante Abwesenheiten**, die **nicht** als Urlaub verbucht werden sollen und für die trotzdem **keine Zeiterfassung** erforderlich ist – z. B. Berufsschule oder inoffizieller wöchentlich freier Tag. Für diese Tage muss der Mitarbeiter keine Arbeitszeiten erfassen; das System behandelt sie nach Freigabe wie freie Tage in der **Zeiterfassung** und in den Auswertungen.
 
 Formularansicht:
-<img width="1077" height="698" alt="image" src="https://github.com/user-attachments/assets/5554278f-eb31-4b75-9cea-6a4a810e758e" />
+<img alt="image" src="https://github.com/user-attachments/assets/5554278f-eb31-4b75-9cea-6a4a810e758e" />
 
 "Massen-Einfügen"-Dialog:
-<img width="1081" height="924" alt="image" src="https://github.com/user-attachments/assets/724eb49a-3d06-4794-8108-9b146389d71a" />
+<img alt="image" src="https://github.com/user-attachments/assets/724eb49a-3d06-4794-8108-9b146389d71a" />
 
 **Ablauf in Kürze**
 
